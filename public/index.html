@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Kho Món Ăn Facebook</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="box">
+    <h3>🔐 Đăng nhập quản trị</h3>
+    <input type="password" id="adminPass" placeholder="Nhập mật khẩu admin">
+    <button onclick="login()">Đăng nhập</button>
+    <p id="loginStatus"></p>
+</div>
+<div class="box" id="adminPanel" style="display:none;">
+
+<h1>🍲 Kho Món Ăn Facebook</h1>
+
+<div class="box">
+    <input type="text" id="search" placeholder="🔎 Tìm kiếm món..." oninput="displayFoods()">
+</div>
+
+<div class="box">
+    <h3>Thêm món ăn</h3>
+    <input type="text" id="name" placeholder="Tên món">
+    <textarea id="description" placeholder="Mô tả"></textarea>
+
+    <select id="category">
+        <option value="">-- Chọn loại --</option>
+        <option value="Món nước">Món nước</option>
+        <option value="Món chiên">Món chiên</option>
+        <option value="Món nướng">Món nướng</option>
+        <option value="Tráng miệng">Tráng miệng</option>
+        <option value="Món chính">Món chính</option>
+    </select>
+
+    <select id="rating">
+        <option value="">-- Đánh giá --</option>
+        <option value="1">1 ⭐</option>
+        <option value="2">2 ⭐⭐</option>
+        <option value="3">3 ⭐⭐⭐</option>
+        <option value="4">4 ⭐⭐⭐⭐</option>
+        <option value="5">5 ⭐⭐⭐⭐⭐</option>
+    </select>
+
+    <input type="file" id="image" accept="image/*">
+
+    <button onclick="addFood()">Thêm món</button>
+</div>
+
+<div id="foodList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
